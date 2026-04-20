@@ -1,5 +1,4 @@
-# FITGUIDEBOT_LIVE
-
+Chat_Assistant
 A Flask-based web application that provides an intelligent vehicle parts search engine using Retrieval-Augmented Generation (RAG) with OpenAI and FAISS vector search. The system specializes in speaker category mapping and supports client-specific customizations.
 
 ## Features
